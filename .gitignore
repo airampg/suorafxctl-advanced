@@ -1,0 +1,11 @@
+__env__
+__pycache__
+*.egg-info
+dist/
+venv/
+.venv/
+.idea/
+.vscode/
+*.json
+build/
+repo.html
