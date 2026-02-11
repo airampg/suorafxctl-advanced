@@ -2,7 +2,7 @@
 
 Unlock full per-key and per-row RGB lighting control for your Roccat Suora FX keyboard. 
 
-This project is an evolution of the [original suorafxctl](https://github.com/wolf2789/suorafxctl) by **wolf2789**. While the original tool focused on standard effects, this edition leverages reverse-engineered USB protocol findings to allow complete programmatic control over every LED on the board.
+This project is an evolution of the [original suorafxctl](https://github.com/flozz/suorafxctl) by **flozz**. While the original tool focused on standard effects, this edition leverages reverse-engineered USB protocol findings to allow complete programmatic control over every LED on the board.
 
 ---
 
@@ -88,7 +88,7 @@ This repository includes a `tools/` directory containing the diagnostic scripts 
 
 ## 📜 Credits & Background
 
-- **Original Author**: [wolf2789](https://github.com/wolf2789) (Original communication logic and base CLI).
+- **Original Author**: [flozz](https://github.com/flozz/suorafxctl) (Original communication logic and base CLI).
 - **RGB Enhancement**: Reverse-engineered and implemented by deciphering the 64-byte `HID INTERRUPT OUT` protocol and the `0xFF - sum(data)` checksum algorithm.
 
 ---
