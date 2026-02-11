@@ -16,6 +16,36 @@ This project is an evolution of the [original suorafxctl](https://github.com/wol
 
 ---
 
+## 🚀 Installation & Setup
+
+### 1. Prerequisites
+- **Python 3.x**
+- **libusb-1.0** (Required for `libusb1` Python wrapper)
+  - **Windows**: Use [Zadig](https://zadig.akeo.ie/) to install the `WinUSB` driver for **Interface 3** of your Roccat Suora FX.
+  - **Linux**: Install via your package manager (e.g., `sudo apt install libusb-1.0-0-dev`).
+
+### 2. Clone the Repository
+```bash
+git clone https://github.com/airampg/suorafxctl-advanced.git
+cd suorafxctl-advanced
+```
+
+### 3. Setup Virtual Environment (Recommended)
+```bash
+python -m venv venv
+# Windows:
+.\venv\Scripts\activate
+# Linux/macOS:
+source venv/bin/activate
+```
+
+### 4. Install Dependencies
+```bash
+pip install libusb1
+```
+
+---
+
 ## 🛠️ Usage
 
 ### Installation
